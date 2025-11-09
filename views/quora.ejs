@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quora</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        .box{
+            height:200px;
+            width:50%;
+            border: 2px solid black;
+            margin-bottom: 2rem;
+            background-color: rgb(244, 205, 139);
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+        }
+        .outer{
+             display: flex;
+           justify-content: center;
+           align-items: center;
+           flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <h1>Quora</h1>
+    <div class="outer"> 
+    <%for(let i=0;i<users.length;i++){ %>
+        <div class="box"> 
+       <a href="/quora/<%=i%>">Show in detail</a>
+      <h3><%=users[i]  %></h3><br>
+      <h4><%=about[i] %></h4>
+     
+
+      </div>
+    <%}%>
+    </div>
+
+    
+</body>
+</html>
